@@ -2,7 +2,7 @@
 
 What changed in anaesthesia guidelines since October 2024, one card per guideline, along the patient’s path from before surgery to afterwards. Every card links to the full text.
 
-**Open it:** https://gundoc9.github.io/guideline-tracker/
+**Open it:** https://ganeshsivasankara.com/guideline-tracker/
 
 ## Using it
 
